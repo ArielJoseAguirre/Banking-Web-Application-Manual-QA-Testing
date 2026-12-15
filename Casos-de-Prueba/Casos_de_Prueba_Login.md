@@ -105,13 +105,20 @@
 
 ---
 
+### TC-LOGIN-005 — Inicio de sesión con credenciales válidas
+
+- **Objetivo:** Verificar que un usuario pueda acceder correctamente con credenciales válidas.
+- **Resultado esperado:** El sistema autentica al usuario y permite acceder a Accounts Overview.
+- **Resultado obtenido:** El inicio de sesión fue exitoso y se mostró la sección Accounts Overview.
+- **Estado:** PASS.
+
 ## Resumen
 
 | Indicador | Resultado |
 |---|---:|
-| Casos diseñados | 4 |
-| Casos ejecutados | 4 |
-| Aprobados | 4 |
+| Casos diseñados | 5 |
+| Casos ejecutados | 5 |
+| Aprobados | 5 |
 | Fallidos | 0 |
 | Bloqueados | 0 |
 

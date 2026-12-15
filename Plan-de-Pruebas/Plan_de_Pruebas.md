@@ -1,72 +1,87 @@
 # PLAN DE PRUEBAS
-## Proyecto: Aplicación Bancaria Web – ParaBank
 
-**Versión:** 1.0  
-**Responsable de QA:** Ariel José Aguirre  
-**Tipo de proyecto:** QA Manual  
-**Estado:** En desarrollo
+## Proyecto: Banking Web Application — ParaBank
 
----
+| Campo | Detalle |
+|---|---|
+| Versión | 2.0 |
+| Responsable de QA | Ariel José Aguirre |
+| Tipo de proyecto | QA Manual |
+| Estado | Ejecución funcional completada |
+| Aplicación | ParaBank |
 
 ## 1. Objetivo
 
-Definir el alcance, los objetivos, la estrategia y los criterios de ejecución de las pruebas funcionales sobre la aplicación bancaria web ParaBank.
+Definir el alcance, los objetivos, la estrategia y los criterios de ejecución de las pruebas funcionales manuales sobre ParaBank, una aplicación bancaria web de demostración.
 
-El propósito es verificar que las funcionalidades respondan correctamente ante diferentes escenarios de uso y detectar posibles defectos.
+El propósito es verificar el comportamiento de las funcionalidades bancarias, identificar posibles defectos y documentar los resultados mediante casos de prueba, evidencias e informes de ejecución.
 
 ## 2. Aplicación bajo prueba
 
-- Nombre: ParaBank.
-- Tipo: Aplicación bancaria web de demostración.
-- Entorno: Navegador web.
-- Modalidad: Pruebas manuales.
+- **Nombre:** ParaBank.
+- **URL:** https://parabank.parasoft.com/parabank/index.htm
+- **Tipo:** Aplicación bancaria web de demostración.
+- **Entorno:** Navegador web.
+- **Modalidad:** Pruebas manuales.
+- **Enfoque:** Caja negra.
 
 ## 3. Alcance de las pruebas
 
-### Funcionalidades incluidas
+### 3.1 Funcionalidades incluidas
 
-- Inicio de sesión.
-- Registro de usuarios.
-- Consulta de cuentas.
-- Transferencias bancarias.
-- Historial de transacciones.
-- Validaciones de formularios.
+Se ejecutaron pruebas sobre los siguientes módulos:
 
-### Fuera del alcance inicial
+1. Login: autenticación y validación de credenciales.
+2. Register: registro de usuarios y validaciones.
+3. Transfer Funds: transferencias entre cuentas.
+4. Bill Pay: pago de servicios.
+5. Find Transactions: búsqueda y filtrado de transacciones.
+6. Open New Account: apertura de cuentas.
+7. Accounts Overview: consulta de cuentas, balances e historial de movimientos.
+
+### 3.2 Fuera del alcance
 
 - Pruebas automatizadas.
-- Pruebas de rendimiento.
-- Pruebas de seguridad especializadas.
-- Pruebas de carga.
+- Pruebas de rendimiento y carga.
+- Pruebas de penetración.
+- Auditorías de seguridad especializadas.
+- Pruebas de accesibilidad.
+- Pruebas de compatibilidad exhaustiva entre navegadores.
 
 ## 4. Estrategia de pruebas
 
-Se realizarán pruebas funcionales manuales mediante la interacción directa con la interfaz gráfica de la aplicación.
+Se realizaron pruebas funcionales manuales mediante la interacción directa con la interfaz gráfica de ParaBank.
 
-Se utilizarán:
+Se aplicaron las siguientes técnicas:
 
-- Técnicas de caja negra.
-- Pruebas positivas y negativas.
+- Pruebas de caja negra.
+- Escenarios positivos y negativos.
 - Validación de campos obligatorios.
+- Validación de importes.
 - Verificación de mensajes del sistema.
+- Verificación de operaciones bancarias.
 - Comparación entre resultados esperados y obtenidos.
+- Exploración de funcionalidades relacionadas.
+
+Los resultados se registraron individualmente y se documentaron los comportamientos inesperados observados.
 
 ## 5. Tipos de pruebas
 
 | Tipo | Objetivo |
 |---|---|
-| Funcionales | Verificar las funcionalidades |
-| Positivas | Validar entradas correctas |
-| Negativas | Validar entradas incorrectas |
-| Exploratorias | Investigar comportamientos |
-| Regresión | Comprobar que cambios no afecten funciones existentes |
+| Funcionales | Verificar el comportamiento de las funcionalidades. |
+| Positivas | Validar operaciones con datos válidos. |
+| Negativas | Comprobar el comportamiento ante datos inválidos. |
+| Exploratorias | Investigar comportamientos no previstos. |
+| Validación de datos | Comprobar importes, campos y resultados. |
 
-## 6. Herramientas
+No se declara una ejecución formal de pruebas de regresión, rendimiento o automatización.
 
-- Microsoft Excel: documentación de casos de prueba.
-- GitHub: almacenamiento del proyecto.
-- Jira: seguimiento de defectos.
-- Navegador web: ejecución de pruebas.
+## 6. Herramientas utilizadas
+
+- **GitHub:** almacenamiento y versionado del proyecto.
+- **Markdown:** documentación de casos de prueba, informes y defectos.
+- **Navegador web:** ejecución manual de las pruebas sobre ParaBank.
 
 ## 7. Criterios de entrada
 
@@ -74,30 +89,56 @@ Se utilizarán:
 - Funcionalidad accesible.
 - Escenarios de prueba definidos.
 - Datos de prueba preparados.
+- Entorno de ejecución operativo.
 
 ## 8. Criterios de salida
 
-- Todos los casos planificados fueron ejecutados o su estado fue documentado.
-- Los resultados fueron registrados.
-- Los defectos encontrados fueron documentados.
-- Se elaboró un informe de resultados.
+- Casos de prueba ejecutados y resultados documentados.
+- Defectos identificados registrados.
+- Evidencias organizadas.
+- Informes de ejecución elaborados.
+- Observaciones relevantes documentadas.
 
 ## 9. Entregables
 
 - Plan de Pruebas.
-- Casos de Prueba.
-- Registro de ejecución.
+- Casos de Prueba de los siete módulos.
+- Informes de ejecución.
 - Reportes de defectos.
-- Evidencias.
-- Informe final de pruebas.
+- Evidencias de ejecución.
+- README principal del proyecto.
 
 ## 10. Riesgos
 
 - Indisponibilidad de la aplicación.
-- Errores del entorno de pruebas.
+- Cambios en el comportamiento del entorno de demostración.
 - Datos de prueba insuficientes.
-- Comportamientos inesperados de la aplicación.
+- Inconsistencias en los datos generados por operaciones anteriores.
+- Resultados dependientes del estado de las cuentas de prueba.
 
-## 11. Estado del proyecto
+## 11. Estado y resultados del proyecto
 
-El proyecto se encuentra en desarrollo. La primera etapa de pruebas del módulo de inicio de sesión fue ejecutada con cuatro casos de prueba aprobados.
+Se completó la ejecución funcional de siete módulos, con un total documentado de 51 casos de prueba.
+
+| Resultado | Cantidad |
+|---|---:|
+| PASS | 44 |
+| FAIL | 7 |
+| Total | 51 |
+
+Se documentaron cuatro defectos funcionales:
+
+- BUG-001: aceptación de importes cero y negativos en transferencias.
+- BUG-002: transferencias superiores al saldo disponible.
+- BUG-003: aceptación de importes cero y negativos en pagos.
+- BUG-004: resultados inconsistentes en el filtro por fecha exacta.
+
+Además, se registró una observación pendiente relacionada con la diferencia de fechas entre el historial y el detalle de una transacción en Accounts Overview.
+
+## 12. Conclusión
+
+El proyecto permitió evaluar funcionalidades habituales de una aplicación bancaria mediante pruebas manuales funcionales.
+
+Se aplicaron técnicas de diseño y ejecución de casos de prueba, validación de datos, identificación de defectos y documentación de resultados.
+
+El trabajo constituye una práctica de QA Manual orientada al dominio bancario y financiero, con entregables organizados para su presentación como portfolio profesional.

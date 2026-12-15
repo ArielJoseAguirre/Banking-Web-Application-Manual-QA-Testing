@@ -55,20 +55,22 @@ Se evaluaron siete módulos funcionales:
 
 ## 6. Resultados de ejecución
 
-Los siguientes módulos cuentan con casos de prueba e informes de ejecución documentados:
+Se ejecutaron 52 casos de prueba distribuidos en siete módulos funcionales.
 
 | Módulo | Casos ejecutados | Resultado |
 |---|---:|---|
-| Login | 4 | 4 PASS |
+| Login | 5 | 5 PASS |
 | Register | 5 | 5 PASS |
 | Transfer Funds | 4 | 1 PASS / 3 FAIL |
 | Bill Pay | 5 | 3 PASS / 2 FAIL |
 | Find Transactions | 6 | 4 PASS / 2 FAIL |
 | Open New Account | 6 | 6 PASS |
 | Accounts Overview | 21 | 21 PASS |
-| **Total** | **51** | **44 PASS / 7 FAIL** |
+| **Total** | **52** | **45 PASS / 7 FAIL** |
 
-Los resultados corresponden a las ejecuciones documentadas. Los casos FAIL representan comportamientos observados que fueron registrados para su análisis.
+**Porcentaje de aprobación: 86,54 %.**
+
+Los casos FAIL representan comportamientos observados y documentados durante la ejecución. No implican que los defectos hayan sido corregidos.
 
 ## 7. Defectos identificados
 

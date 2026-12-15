@@ -147,5 +147,13 @@ Incluye diseño de casos de prueba, ejecución de escenarios positivos y negativ
 El portfolio tiene como finalidad demostrar conocimientos prácticos y capacidad de documentación para una posición de **QA Tester Junior**, con orientación al dominio bancario y financiero.
 ## 8. Estructura del proyecto
 
+## Informe Final de QA
+
+[Ver Informe Final de QA](./Informe_Final_QA.md)
+
+El informe presenta los resultados generales de las pruebas,
+los defectos identificados, las observaciones y las conclusiones
+del proyecto.
+
 ```text
 Banking-Web-Application-Manual-QA

@@ -118,13 +118,15 @@ No se declara una ejecución formal de pruebas de regresión, rendimiento o auto
 
 ## 11. Estado y resultados del proyecto
 
-Se completó la ejecución funcional de siete módulos, con un total documentado de 51 casos de prueba.
+Se completó la ejecución funcional de siete módulos, con un total de 52 casos de prueba.
 
 | Resultado | Cantidad |
 |---|---:|
-| PASS | 44 |
+| PASS | 45 |
 | FAIL | 7 |
-| Total | 51 |
+| Total | 52 |
+
+**Porcentaje de aprobación: 86,54 %.**
 
 Se documentaron cuatro defectos funcionales:
 
